@@ -1,3 +1,3 @@
 ## Hosting Repo
 
-Für https://dmtask.github.io/app/
+Für https://dmtask.de
